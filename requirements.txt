@@ -1,0 +1,22 @@
+# Core dependencies
+opencv-python==4.8.1.78
+numpy==1.24.3
+
+# Deep learning for person detection
+ultralytics==8.0.200  # YOLO v8 for object detection
+
+# HTTP requests and VPS communication
+requests==2.31.0
+
+# Environment variables
+python-dotenv==1.0.0
+
+# Web server (for VPS)
+flask==3.0.0
+flask-cors==4.0.0
+
+# Data handling
+Pillow==10.1.0
+
+# For Raspberry Pi Camera (optional, install if using Pi Camera)
+# picamera2  # Uncomment if using Raspberry Pi Camera Module
